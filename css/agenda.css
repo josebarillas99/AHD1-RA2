@@ -1,0 +1,77 @@
+.agenda {
+  background-color: #CC4100;
+  padding: 48px 24px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  width: 100%;
+  box-sizing: border-box;
+}
+
+.agenda__inner {
+  max-width: 700px;
+  width: 100%;
+  text-align: center;
+}
+
+.agenda__titulo {
+  color: #fff;
+  font-size: 1.8rem;
+  font-weight: 700;
+  letter-spacing: 0.05em;
+  margin: 0 0 28px;
+}
+
+.agenda__tabla-wrapper {
+  overflow-x: auto;
+  border-radius: 8px;
+}
+
+.agenda__tabla {
+  width: 100%;
+  border-collapse: collapse;
+  font-size: 0.88rem;
+}
+
+.agenda__tabla thead tr {
+  background-color: #7a2e10;
+  color: #fff;
+}
+
+.agenda__tabla thead th {
+  padding: 12px 16px;
+  text-align: center;
+  font-weight: 600;
+  letter-spacing: 0.03em;
+}
+
+.agenda__tabla tbody tr {
+  background-color: #e8a07a;
+  color: #5a1e08;
+}
+
+.agenda__tabla tbody tr:nth-child(even) {
+  background-color: #d4845a;
+}
+
+.agenda__tabla tbody td {
+  padding: 11px 16px;
+  text-align: center;
+  border-bottom: 1px solid #c0652a;
+}
+
+.agenda__tabla tbody tr:hover {
+  background-color: #f5c4a0;
+  transition: background 0.2s ease;
+}
+
+.agenda__icono-editar {
+  width: 20px;
+  height: 20px;
+  cursor: pointer;
+  transition: transform 0.2s ease;
+}
+
+.agenda__icono-editar:hover {
+  transform: scale(1.3);
+}

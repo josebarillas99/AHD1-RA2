@@ -1,0 +1,46 @@
+.banner{
+    width: 100%;
+    height: 400px;
+    background-color: #993000;
+    display: flex;
+}
+.info-banner{
+    width: 50%;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    padding: 0px 30px;
+}
+.foto-banner{
+    width: 50%;
+    height: 400px;
+    background-image: url("../images/ft-banner.jpg");
+    background-size: cover;
+    background-position: center;
+}
+.formulario{
+    display: flex;
+}
+p{
+    text-align: justify;
+}
+input, button{
+    padding: 7px;
+    border-radius: 10px;
+}
+input{
+    margin-right: 10px;
+    border: none;
+    width: 200px;
+}
+button{
+    background-color: #CC4100;
+    border: white 1px solid;
+    width: 150%;
+    color: white;
+
+}
+button{
+    background-color: #df6a34;
+}

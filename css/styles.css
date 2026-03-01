@@ -1,0 +1,7 @@
+/* ficheros de estilos generales */
+@import url('https://fonts.googleapis.com/css2?family=DynaPuff:wght@400..700&family=Foldit:wght@100..900&family=Jaro:opsz@6..72&display=swap');
+body{
+    margin: 0;
+    font-family: DynaPuff; 
+    font-size: 12px;
+}
